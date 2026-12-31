@@ -1,7 +1,7 @@
 {
-  "version": "1.8",
-  "file": "DeskControlSetup-1.8.exe",
-  "sha256": "e80cb01ba65aae21c434d26254e0a05f076f2514f2f13ceabe6b139dd1236095",
-  "size": 1458416,
-  "notes": "Brings back a Home page that was removed. Removed pages are now kept in a list and can be brought back at any time, also after a restart."
+  "version": "1.9",
+  "file": "DeskControlSetup-1.9.exe",
+  "sha256": "753d0535a1b194ce47339b89d6646f65bf237e7ae815aa78235c4cdf7e16edd9",
+  "size": 1566960,
+  "notes": "Screenshots, built in: choose an area or window with a magnifier, draw on it, blur, whole pages, copy text or a colour, keep pictures on top. Takes over your ShareX shortcuts and folder when you say so. New keys and a ready-made page for the Stream Deck and Dock."
 }
