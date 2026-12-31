@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "file": "DeskControlSetup-1.5.1.exe",
-  "sha256": "e0daed198e1bb08c2b291057441cb87bb0281ae911972fe68576f07a0846ac61",
-  "size": 1402608,
-  "notes": "The first update that comes from GitHub. It changes nothing else, so you can see that updating works."
+  "version": "1.6",
+  "file": "DeskControlSetup-1.6.exe",
+  "sha256": "c678281d61d9b3688765b81f1f23c6cd718893da18bcc4c10d9481e1e4eed15d",
+  "size": 1407728,
+  "notes": "The Seiren V3 Chroma no longer flickers. Its colours now travel around the microphone, 30 times a second, and every theme has its own soft version for it."
 }
