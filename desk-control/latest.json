@@ -1,7 +1,7 @@
 {
-  "version": "1.7",
-  "file": "DeskControlSetup-1.7.exe",
-  "sha256": "606fce079e883ad1a5b5f4fcf07adced7907751eb463e60360ad9d62440c18e2",
-  "size": 1446640,
-  "notes": "Remove, move, duplicate and bring back pages, also from one device to the other. Ready-made pages (Revit, AutoCAD, music, Windows, internet). Many new functions for keys and knobs. Stream Deck and Stream Dock turn black when the PC shuts down."
+  "version": "1.8",
+  "file": "DeskControlSetup-1.8.exe",
+  "sha256": "e80cb01ba65aae21c434d26254e0a05f076f2514f2f13ceabe6b139dd1236095",
+  "size": 1458416,
+  "notes": "Brings back a Home page that was removed. Removed pages are now kept in a list and can be brought back at any time, also after a restart."
 }
