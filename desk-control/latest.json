@@ -1,7 +1,7 @@
 {
-  "version": "1.6",
-  "file": "DeskControlSetup-1.6.exe",
-  "sha256": "c678281d61d9b3688765b81f1f23c6cd718893da18bcc4c10d9481e1e4eed15d",
-  "size": 1407728,
-  "notes": "The Seiren V3 Chroma no longer flickers. Its colours now travel around the microphone, 30 times a second, and every theme has its own soft version for it."
+  "version": "1.7",
+  "file": "DeskControlSetup-1.7.exe",
+  "sha256": "606fce079e883ad1a5b5f4fcf07adced7907751eb463e60360ad9d62440c18e2",
+  "size": 1446640,
+  "notes": "Remove, move, duplicate and bring back pages, also from one device to the other. Ready-made pages (Revit, AutoCAD, music, Windows, internet). Many new functions for keys and knobs. Stream Deck and Stream Dock turn black when the PC shuts down."
 }
