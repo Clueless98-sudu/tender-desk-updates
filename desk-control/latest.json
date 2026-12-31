@@ -1,7 +1,7 @@
 {
-  "version": "1.9",
-  "file": "DeskControlSetup-1.9.exe",
-  "sha256": "753d0535a1b194ce47339b89d6646f65bf237e7ae815aa78235c4cdf7e16edd9",
-  "size": 1566960,
-  "notes": "Screenshots, built in: choose an area or window with a magnifier, draw on it, blur, whole pages, copy text or a colour, keep pictures on top. Takes over your ShareX shortcuts and folder when you say so. New keys and a ready-made page for the Stream Deck and Dock."
+  "version": "1.9.1",
+  "file": "DeskControlSetup-1.9.1.exe",
+  "sha256": "6484f602ec770db57bc2a0e49de1dc643485ec7ef47e886dbc3c78f294db20b7",
+  "size": 1568496,
+  "notes": "The screenshot keys on your Stream Deck and Stream Dock now use Desk control's own screenshot tool. Keys that opened the Windows tool are changed by themselves."
 }
