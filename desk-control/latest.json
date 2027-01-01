@@ -1,7 +1,7 @@
 {
-  "version": "1.10",
-  "file": "DeskControlSetup-1.10.exe",
-  "sha256": "c48a662a6abe639089d829807d7efcb96ad6d84e68460f86354e2d6175c28dd3",
-  "size": 1626352,
-  "notes": "New section Fans and cooler: the screens in Lian Li fans and coolers can show the shared theme, your pictures and videos, or live displays such as temperature, clock and weather. Read the three steps there before you switch. Desk control only sends pictures and never changes a fan or pump speed."
+  "version": "1.11",
+  "file": "DeskControlSetup-1.11.exe",
+  "sha256": "af2d4ed69b45455e60e8c5f0cd42467c4e73d8b9891ae26f7645b990ce28f675",
+  "size": 1640176,
+  "notes": "Keypad: a switch that turns the Razer Tartarus V2 off and on. While it is off, Windows and games act as if it was unplugged, so it can't get in the way of a controller. The first time, Windows asks for your permission. There is also a key for it on both decks."
 }
